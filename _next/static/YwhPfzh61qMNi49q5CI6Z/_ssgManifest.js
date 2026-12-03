@@ -1,1 +1,0 @@
-self.__SSG_MANIFEST=new Set(["\u002Fdev\u002Fshot\u002F[block]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
