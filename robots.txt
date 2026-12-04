@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://marat3325.github.io/kumykov/sitemap.xml
